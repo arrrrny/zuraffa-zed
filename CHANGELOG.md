@@ -1,3 +1,8 @@
+## [8.0.0-dev.44] - 2026-12-16
+
+### Changed
+- Updated to version 8.0.0-dev.44
+
 ## [7.2.0] - 2026-10-20
 
 ### Changed
