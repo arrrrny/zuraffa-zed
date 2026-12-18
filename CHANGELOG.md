@@ -1,3 +1,8 @@
+## [8.0.0-dev.51] - 2026-12-19
+
+### Changed
+- Updated to version 8.0.0-dev.51
+
 ## [8.0.0-dev.49] - 2026-12-18
 
 ### Changed
