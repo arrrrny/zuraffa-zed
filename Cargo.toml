@@ -1,6 +1,6 @@
 [package]
 name = "mcp-server-zuraffa"
-version = "8.0.0-dev.70"
+version = "8.0.0-dev.72"
 edition = "2021"
 
 [lib]
