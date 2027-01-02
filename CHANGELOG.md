@@ -1,3 +1,8 @@
+## [8.0.0-dev.82] - 2027-01-02
+
+### Changed
+- Updated to version 8.0.0-dev.82
+
 ## [8.0.0-dev.81] - 2027-01-02
 
 ### Changed
